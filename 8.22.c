@@ -19,7 +19,6 @@ int main() {
 
     t = 1;
 
-    // Simple transpose
     for (col = 0; col < sparse[0][1]; col++) {
         for (i = 1; i <= n; i++) {
             if (sparse[i][1] == col) {
