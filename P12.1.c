@@ -6,7 +6,8 @@ int main()
     int arr[100], key;
     int low, high, mid, found = 0;
 
-    
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
 
     printf("Enter elements: ");
     for(i = 0; i < n; i++)
