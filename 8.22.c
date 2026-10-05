@@ -13,9 +13,7 @@ int main() {
     for (i = 1; i <= n; i++) {
         scanf("%d %d %d", &sparse[i][0], &sparse[i][1], &sparse[i][2]);
     }
-    trans[0][0] = sparse[0][1];
-    trans[0][1] = sparse[0][0];
-    trans[0][2] = sparse[0][2];
+    
 
     t = 1;
 
