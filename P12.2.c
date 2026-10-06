@@ -27,11 +27,9 @@ void heapSort(int arr[], int n)
 {
     int i, temp;
 
-    /* Build Max Heap */
     for(i = n / 2 - 1; i >= 0; i--)
         heapify(arr, n, i);
-
-    /* Extract elements from heap */
+        
     for(i = n - 1; i > 0; i--)
     {
         temp = arr[0];
