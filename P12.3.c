@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main()
 {
     int n, i, j, temp;
@@ -16,7 +15,6 @@ int main()
     printf("Enter element to be searched: ");
     scanf("%d", &key);
 
-    /* Sort the array */
     for(i = 0; i < n - 1; i++)
     {
         for(j = i + 1; j < n; j++)
@@ -30,7 +28,6 @@ int main()
         }
     }
 
-    /* Binary Search */
     low = 0;
     high = n - 1;
 
