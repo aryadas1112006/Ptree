@@ -13,7 +13,9 @@ void selectionSortAscending(int arr[], int n)
             if(arr[j] < arr[min])
                 min = j;
         }
-
+        temp = arr[i];
+        arr[i] = arr[min];
+        arr[min] = temp;
        
     }
 }
