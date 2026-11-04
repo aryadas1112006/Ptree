@@ -23,7 +23,22 @@ int largest = i;
         heapify(arr, n, largest);
     }
 }
+void heapSort(int arr[], int n)
+{
+    int i, temp;
 
+    for(i = n / 2 - 1; i >= 0; i--)
+        heapify(arr, n, i);
+        
+    for(i = n - 1; i > 0; i--)
+    {
+        temp = arr[0];
+        arr[0] = arr[i];
+        arr[i] = temp;
+
+        heapify(arr, i, 0);
+    }
+}
 int main()
 {
     int n, i;
