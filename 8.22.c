@@ -1,5 +1,23 @@
 #include <stdio.h>
 
+int main() {
+    int sparse[20][3], trans[20][3];
+    int i, j, n, t, row, col;
+
+    printf("Enter number of rows, columns and non-zero elements: ");
+    scanf("%d %d %d", &sparse[0][0], &sparse[0][1], &sparse[0][2]);
+
+    n = sparse[0][2];
+
+    printf("Enter row, column and value of non-zero elements:\n");
+    for (i = 1; i <= n; i++) {
+        scanf("%d %d %d", &sparse[i][0], &sparse[i][1], &sparse[i][2]);
+    }
+    trans[0][0] = sparse[0][1];
+    trans[0][1] = sparse[0][0];
+    trans[0][2] = sparse[0][2];
+
+    t = 1;
 
     for (col = 0; col < sparse[0][1]; col++) {
         for (i = 1; i <= n; i++) {
