@@ -1,4 +1,18 @@
+#include <stdio.h>
+
+
+void quickSort(int arr[], int low, int high);
+int partition(int arr[], int low, int high);
+
+
+int partition(int arr[], int low, int high)
 {
+int pivot = arr[high];
+    int i = low - 1;
+    int j, temp;
+    for(j = low; j < high; j++)
+    {
+        if(arr[j] < pivot)
         {
             i++;
 
