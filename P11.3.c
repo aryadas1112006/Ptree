@@ -9,16 +9,6 @@ int pivot = arr[high];
     int i = low - 1;
     int j, temp;
     for(j = low; j < high; j++)
-    {
-        if(arr[j] < pivot)
-        {
-            i++;
-
-            temp = arr[i];
-            arr[i] = arr[j];
-            arr[j] = temp;
-        }
-    }
 
     temp = arr[i + 1];
     arr[i + 1] = arr[high];
