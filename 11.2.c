@@ -51,12 +51,6 @@ void display(int arr[], int n)
 int main()
 {
     int n, i;
-
-    printf("Enter no.of elements: ");
-    scanf("%d", &n);
-
-    int arr[n], asc[n], desc[n];
-
     printf("Enter elements: ");
     for(i = 0; i < n; i++)
     {
