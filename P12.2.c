@@ -14,14 +14,6 @@ int largest = i;
     if(right < n && arr[right] > arr[largest])
         largest = right;
 
-    if(largest != i)
-    {
-        temp = arr[i];
-        arr[i] = arr[largest];
-        arr[largest] = temp;
-
-        heapify(arr, n, largest);
-    }
 }
 void heapSort(int arr[], int n)
 {
