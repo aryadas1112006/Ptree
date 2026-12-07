@@ -2,12 +2,12 @@
 int main()
 {
 
-    int n, i, j, temp, key, low, high, mid, found = 0;
+    int n, i, j, temp;
+    int arr[100], key;
+    int low, high, mid, found = 0;
 
-    printf("Enter no.of elements: ");
+    printf("Enter number of elements: ");
     scanf("%d", &n);
-
-    int arr[n];
     
 printf("Enter elements: ");
     for(i = 0; i < n; i++)
