@@ -43,4 +43,10 @@ int main()
         else
             high = mid - 1;
     }
+    if(found)
+        printf("Element found");
+    else
+        printf("Element not found");
+
+    return 0;
 }
