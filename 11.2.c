@@ -34,7 +34,9 @@ void selectionSortDescending(int arr[], int n)
                 max = j;
         }
 
-       
+        temp = arr[i];
+        arr[i] = arr[max];
+        arr[max] = temp;
     }
 }
 
