@@ -26,17 +26,6 @@ int partition(int arr[], int low, int high)
     return i + 1;
 }
 
-void quickSort(int arr[], int low, int high)
-{
-    if(low < high)
-    {
-        int p = partition(arr, low, high);
-
-        quickSort(arr, low, p - 1);
-        quickSort(arr, p + 1, high);
-    }
-}
-
 int main()
 {
     int n, i;
