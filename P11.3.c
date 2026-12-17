@@ -35,3 +35,27 @@ void quickSort(int arr[], int low, int high)
         quickSort(arr, p + 1, high);
     }
 }
+int main()
+{
+    int n, i;
+
+    printf("Enter no.of elements: ");
+    scanf("%d", &n);
+
+    int arr[n];
+    printf("Enter elements: ");
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+
+    quickSort(arr, 0, n - 1);
+
+    printf("\nAscending order: ");
+    for(i = 0; i < n; i++)
+    {
+        printf("%d ", arr[i]);
+    }
+
+    return 0;
+}
